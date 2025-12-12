@@ -1,3 +1,27 @@
 {
-  "recommendations": ["Vue.volar"]
+  "recommendations": [
+    // Vue 开发
+    "Vue.volar",
+    "Vue.vscode-typescript-vue-plugin",
+
+    // 代码格式化
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "stylelint.vscode-stylelint",
+
+    // 代码质量
+    "streetsidesoftware.code-spell-checker",
+    "usernamehw.errorlens",
+
+    // Git 工具
+    "eamodio.gitlens",
+
+    // 图标主题
+    "pkief.material-icon-theme",
+
+    // 其他实用工具
+    "antfu.iconify",
+    "antfu.unocss",
+    "bradlc.vscode-tailwindcss"
+  ]
 }
