@@ -1,8 +1,5 @@
 module.exports = {
-  extends: [
-    'stylelint-config-standard',
-    'stylelint-config-recommended-vue'
-  ],
+  extends: ['stylelint-config-standard', 'stylelint-config-recommended-vue'],
   rules: {
     'selector-class-pattern': null,
     'no-descending-specificity': null,
@@ -20,4 +17,4 @@ module.exports = {
       }
     ]
   }
-}
+};

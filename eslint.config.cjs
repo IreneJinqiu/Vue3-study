@@ -13,6 +13,17 @@ const prettierConfig = (prettierPlugin && prettierPlugin.configs && prettierPlug
 
 module.exports = [
   {
+    // Ignore patterns migrated from .eslintignore
+    ignores: [
+      'node_modules',
+      'dist',
+      '*.min.js',
+      'coverage',
+      '*.log',
+      '.DS_Store'
+    ]
+  },
+  {
     files: ["**/*.{js,ts,vue}"],
     languageOptions: {
       parser: require('vue-eslint-parser'),
@@ -47,7 +58,6 @@ module.exports = [
       'no-undef': 'off',
       'no-unused-vars': 'off',
       'prettier/prettier': 'error'
-    },
-    
+    }
   }
 ];
